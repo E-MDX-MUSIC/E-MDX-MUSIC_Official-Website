@@ -425,3 +425,31 @@ button:focus {
   .img1text{
     animation: fade-in 500ms ease-in-out;
   }
+
+
+/* 手机端自适应 */
+@media only screen and (max-width: 768px) {
+    .navbar ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+    }
+
+    .navbar li {
+        float: none;          /* 取消浮动 */
+        width: auto;
+    }
+
+    .navbar a {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+
+    .dropdown-content {
+        left: 50%;
+        transform: translateX(-50%);   /* 让下拉菜单居中 */
+        min-width: 120px;
+    }
+}
+
